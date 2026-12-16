@@ -1,0 +1,2 @@
+f x y :: Integer -> Integer -> Integer
+f x y = x^2 + y^2
